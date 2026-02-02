@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>English</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <header class="header" id = "header">
+    <div id="burger"></div>
+    <div id="menu">
+  <a href="#section1" class="text_menu">Главная</a>
+  <a href="#section2" class="text_menu" id = "our">О нас</a>
+  <a href="#section3" class="text_menu" id = "test">Пройти тест</a>
+  </div>
+  <h1 id = 'title'> Изучай английский 
+    <br>
+    язык онлайн
+  </h1>
+  <div id="secret">Learn English online</div>
+  <p class = 'inf'><b>  1000+ </b> <br> учеников </p>
+  <p class = 'inf'><b>  100+ </b> <br> преподавателей </p>
+  <p class = 'inf'><b>  100% </b> <br> результат </p>
+    <button id = "theme"> Тема </button>
+  </header>
+
+  <div id = "main">
+    <h2 id = 's1'> Как работает наша школа? </h2>
+    <div id="section1" class = "secc">
+      <div class = "block"> 
+        <img src="книги.png" class = "img">
+        <p class = "text-block"> Изучай теорию </p>
+      </div>
+      <img src = "стрелка.png" class = 'arrow'>
+      <div class = "block"> 
+        <img src="тест.png" class = "img">
+        <p class = "text-block"> Проходи тест </p>
+      </div>
+      <img src = "стрелка.png" class = 'arrow'>
+      <div class = "block"> 
+        <img src="рез.png" class = "img">
+        <p class = "text-block"> Получай оценку </p>
+      </div>
+    </div>
+    <h2 id = 's2'> Заверши регистрацию и пройди краткий тест по оценке знаний</h2>
+    <div id="section2" class = "secc" >
+      <div class = "block-inp">
+        <input class = 'input' type="text" id="input1" placeholder="Введите имя"> 
+        <input class = 'input' type="text" id="input2" placeholder="Введите номер телефона"> 
+        <input class = 'input' type="text" id="input3" placeholder="Введите почту"> 
+        <button id = "reg"> Зарегестрироваться </button>
+      </div>
+
+    </div>
+    <div id="section3" class = "secc">
+      <h2 id = 's3'> Пройди тест и узнай уровень своих знаний</h2>
+      <div class="container">
+        <!-- Первый-->
+        <div class="column" id = 'first'>
+          <p class = 'quest'>  1. “My name’s Tamara. I __________ twenty-one years old.” </p>
+          <label><input type="radio" name="group1" value="1"> is </label>
+          <label><input type="radio" name="group1" value="2"> am</label>
+          <label><input type="radio" name="group1" value="3"> are</label>
+        </div>
+
+        <!-- Второй -->
+        <div class="column">
+          <p class = 'quest'> 2. “Is Igor a teacher?” “ No, __________ .” </p>
+          <label><input type="radio" name="group2" value="4"> he isn’t</label>
+          <label><input type="radio" name="group2" value="5"> he not</label>
+          <label><input type="radio" name="group2" value="6"> he doesn't</label>
+        </div>
+      </div>
+      <div class="container">
+        <!-- Первый-->
+        <div class="column" id = 'first'>
+          <p class = 'quest'> 3. My brother  __________ like to go to school. </p>
+          <label><input type="radio" name="group3" value="7" > doesn't </label>
+          <label><input type="radio" name="group3" value="8"> don't</label>
+          <label><input type="radio" name="group3" value="9"> not</label>
+        </div>
+
+        <!-- Второй -->
+        <div class="column" id = 'four'>
+          <p class = 'quest'> 4. My friend and me __________ </p>
+          <label><input type="radio" name="group4" value="10"> both like rock </label>
+          <label><input type="radio" name="group4" value="11"> like rock both</label>
+          <label><input type="radio" name="group4" value="12"> like both rock </label>
+        </div>
+      </div>
+      <div class="container">
+        <!-- Первый-->
+        <div class="column" id = 'first'>
+          <p class = 'quest'> 5. I __________ the Beatles last year, but now I do.. </p>
+          <label><input type="radio" name="group5" value="13"> doesn't </label>
+          <label><input type="radio" name="group5" value="14"> don't</label>
+          <label><input type="radio" name="group5" value="15"> didn't</label>
+        </div>
+
+        <!-- Второй -->
+        <div class="column" id = 'five'>
+          <p class = 'quest'> 6. My mother  __________ me to buy some bread from the shop </p>
+          <label><input type="radio" name="group6" value="16"> told </label>
+          <label><input type="radio" name="group6" value="17"> talk </label>
+          <label><input type="radio" name="group6" value="18"> said</label>
+        </div>
+      </div>
+      <button id="checkBtn">Проверить</button>
+    <!--main-->
+    </div>
+  
+    <script src="polapp.js"></script>
+</body>
+
+</html>
